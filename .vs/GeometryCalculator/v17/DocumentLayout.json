@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u041A\u043E\u043B\u043B\u0435\u0434\u0436 3 \u043A\u0443\u0440\u0441\\\u041C\u0430\u0442\u044B\u0441\u0438\u043A\\GeometryCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EED739F6-DAF2-4C93-A206-32F1E0C6BB19}|GeometryCalculator\\GeometryCalculator.csproj|c:\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436 3 \u043A\u0443\u0440\u0441\\\u043C\u0430\u0442\u044B\u0441\u0438\u043A\\geometrycalculator\\geometrycalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED739F6-DAF2-4C93-A206-32F1E0C6BB19}|GeometryCalculator\\GeometryCalculator.csproj|solutionrelative:geometrycalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 299,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u041A\u043E\u043B\u043B\u0435\u0434\u0436 3 \u043A\u0443\u0440\u0441\\\u041C\u0430\u0442\u044B\u0441\u0438\u043A\\GeometryCalculator\\GeometryCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "GeometryCalculator\\Program.cs",
+              "ToolTip": "C:\\\u041A\u043E\u043B\u043B\u0435\u0434\u0436 3 \u043A\u0443\u0440\u0441\\\u041C\u0430\u0442\u044B\u0441\u0438\u043A\\GeometryCalculator\\GeometryCalculator\\Program.cs",
+              "RelativeToolTip": "GeometryCalculator\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:04:44.029Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
