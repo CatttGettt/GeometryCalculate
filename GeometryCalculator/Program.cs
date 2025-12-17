@@ -8,7 +8,7 @@ namespace GeometryCalculator
         {
             Console.WriteLine("=== Расчет параметров круга и шара ===");
             CalculateCircleAndSphere();
-            CalculateRectanglePerimeter();
+            CalculateRectangle();
         }
 
         static void CalculateCircleAndSphere()
@@ -34,7 +34,7 @@ namespace GeometryCalculator
             }
         }
 
-        static void CalculateRectanglePerimeter()
+        static void CalculateRectangle()
         {
             Console.Write("Введите длину первой стороны: ");
             if (!double.TryParse(Console.ReadLine(), out double side1) || side1 <= 0)
@@ -50,9 +50,13 @@ namespace GeometryCalculator
                 return;
             }
 
-            // Периметр прямоугольника
+            // 1. Периметр прямоугольника
             double perimeter = 2 * (side1 + side2);
             Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
+
+            // 2. Площадь прямоугольника (новый функционал)
+            double area = side1 * side2;
+            Console.WriteLine($"Площадь прямоугольника: {area:F2}");
         }
     }
 }
